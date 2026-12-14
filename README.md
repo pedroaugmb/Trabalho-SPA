@@ -63,4 +63,4 @@ Para gerar o build de produção:
 npm run build
 ```
 
-> **Nota de segurança:** nunca versione o arquivo `.env` com sua chave real no GitHub. Como esta é uma aplicação puramente client-side (Vite), variáveis com prefixo `VITE_` são embutidas no bundle final ao gerar o build (`dist/`), portanto utilize uma chave restrita/temporária para uso local ou acadêmico.
+> **Nota de segurança:** Como esta é uma aplicação puramente client-side (Vite), variáveis com prefixo `VITE_` são embutidas no bundle final ao gerar o build (`dist/`), portanto utilize uma chave restrita/temporária para uso local ou acadêmico.
